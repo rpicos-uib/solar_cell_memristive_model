@@ -1,4 +1,4 @@
-# solar_cell_memristive_model
+# Solar Cell Memristive Model
 The code here is the matlab code of the paper in doi: 10.1109/TED.2025.3546192
 
 If you use the code, please cite us:
